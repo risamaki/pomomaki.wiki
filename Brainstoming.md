@@ -16,8 +16,9 @@ Undecided
 * to dedicate each pomodoro to a task or to have it more general 
 * whether to have the history of previous pomodoro's on the side 
 
-## Future Ideas
-* have timer be in the shape of a maki roll and it will roll as the time goes on
-
 ## Technology
 * build using react or react-native
+
+## Future Ideas
+* have timer be in the shape of a maki roll and it will roll as the time goes on
+* cute animation that cheers you on 
