@@ -18,4 +18,6 @@ Undecided
 
 ## Future Ideas
 * have timer be in the shape of a maki roll and it will roll as the time goes on
-*
+
+## Technology
+* build using react or react-native
