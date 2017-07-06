@@ -1,6 +1,6 @@
 ## Features 
-Standard Pomodoro Workflow
-* 25 min work times, 5 min break times
+Basics
+* 25 min work timer, 5 min break timer
 * long break of 15 min after 3 consecutive Pomodoro's
 
 Ability to customize
@@ -10,7 +10,12 @@ Ability to customize
 
 UI
 * timer in the middle 
-* history of previous pomodoro's on the side 
+* [TBD] what to show behind the timer (unsplash images? motivational quotes? animations?)
 
 Undecided
 * to dedicate each pomodoro to a task or to have it more general 
+* whether to have the history of previous pomodoro's on the side 
+
+## Future Ideas
+* have timer be in the shape of a maki roll and it will roll as the time goes on
+*
