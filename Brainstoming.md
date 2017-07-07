@@ -1,7 +1,9 @@
 ## Features 
 Basics
 * 25 min work timer, 5 min break timer
-* long break of 15 min after 3 consecutive Pomodoro's
+* long break of 15 min after 3 consecutive Pomodoro's 
+* show list on side of complete pomos
+* be able to tag what "project" the task is 
 
 Ability to customize
 * how long the work times are 
