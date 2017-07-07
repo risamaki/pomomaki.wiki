@@ -1,1 +1,1 @@
-Basic Setup: https://github.com/facebookincubator/create-react-app
+Initial Setup: https://github.com/facebookincubator/create-react-app
