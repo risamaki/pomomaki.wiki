@@ -9,6 +9,7 @@
 ### Phase 2:
 * be able to tag what "project" the task is 
 * show list on side of complete pomos
+((https://medium.com/@diamondgfx/learning-react-with-create-react-app-part-3-322447d14192))
 * [TBD] what to show behind the timer (unsplash images? motivational quotes? animations?)
 
 ## Technology
