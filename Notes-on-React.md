@@ -1,0 +1,5 @@
+* PROPS are properties inside of a React component that are passed in from somewhere (generally the parent)
+components use these to talk to each other
+
+* STATE used to help the component react to data that doesn't come from a parent componenet (user input for ex)
+componenet's state can be passed down to it's own children as a prop
