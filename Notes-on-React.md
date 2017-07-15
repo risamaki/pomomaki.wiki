@@ -7,3 +7,5 @@ components use these to talk to each other
 componenet's state can be passed down to it's own children as a prop
 
 https://developmentarc.gitbooks.io/react-indepth/content/life_cycle/birth/premounting_with_componentwillmount.html
+
+https://facebook.github.io/react/docs/thinking-in-react.html
