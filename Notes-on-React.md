@@ -1,3 +1,5 @@
+* App Component should remain a littlel more specialized and exist really only to contain our application itself 
+
 * PROPS are properties inside of a React component that are passed in from somewhere (generally the parent)
 components use these to talk to each other
 
