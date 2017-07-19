@@ -5,6 +5,7 @@
 * 5 min break timer
 * long break of 15 min after 3 consecutive Pomodoro's 
 * notification to go off when you have completed a Pomo 
+* a stop button that stops the pomo and resets the time
 
 ### Phase 2: Settings Modal
 * Be able to change the timer length (working &/or break) in a Settings Modal
