@@ -7,7 +7,8 @@
 * notification to go off when you have completed a Pomo 
 * a stop button that stops the pomo and resets the time
 
-### Phase 2: Settings Modal
+### Phase 2: Settings
+* Create a toolbar: holds the settings button and the Login/Logout Button
 * Be able to change the timer length (working &/or break) in a Settings Modal
 * Be able to change the number of Pomo's it takes to enter the long break
 * Login/Logout - to save the pomos you did 
