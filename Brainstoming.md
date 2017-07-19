@@ -1,20 +1,28 @@
 ## Features To Implement:
 
-### Phase 1:
-* 25 min work timer, 5 min break timer
+### Phase 1: Basic Functionality
+* 25 min work timer
+* 5 min break timer
 * long break of 15 min after 3 consecutive Pomodoro's 
-* Be able to change the timer length in a Settings Modal
-* Be able to change the number of Pomo's it takes to enter the long break
+* notification to go off when you have completed a Pomo 
 
-### Phase 2:
-* be able to tag what "project" the task is 
+### Phase 2: Settings Modal
+* Be able to change the timer length (working &/or break) in a Settings Modal
+* Be able to change the number of Pomo's it takes to enter the long break
+* Login/Logout - to save the pomos you did 
+
+### Phase 3: Organization
 * show list on side of complete pomos
-((https://medium.com/@diamondgfx/learning-react-with-create-react-app-part-3-322447d14192))
-* [TBD] what to show behind the timer (unsplash images? motivational quotes? animations?)
+(https://medium.com/@diamondgfx/learning-react-with-create-react-app-part-3-322447d14192)
+* Create a notes area where you can jot down things that come to your mind during your pomo -- later when the pomo completes, the notes will save and you can see them when you click on the specific pomo on the complete pomo side panel 
+
+## Phase 4: Statistics 
+* be able to tag what "project" the task is 
 
 ## Technology
-* build using react or react-native
+* build using react
 
 ## Future Ideas
 * have timer be in the shape of a maki roll and it will roll as the time goes on
 * cute animation that cheers you on 
+* [TBD] Decide what to show behind the timer (unsplash images? motivational quotes? animations?)
