@@ -9,10 +9,9 @@
 * Fix UI
 
 ### Phase 2: Settings
-* Create a toolbar: holds the settings button and the Login/Logout Button
+* Create a component: holds the settings button (and eventually the Login/Logout Button(?))
 * Be able to change the timer length (working &/or break) in a Settings Modal
 * Be able to change the number of Pomo's it takes to enter the long break
-* Login/Logout - to save the pomos you did 
 * Fix UI
 
 ### Phase 3: Organization
@@ -21,6 +20,7 @@
 * Create a notes area where you can jot down things that come to your mind during your pomo -- later when the pomo completes, the notes will save and you can see them when you click on the specific pomo on the complete pomo side panel 
 
 ## Phase 4: Statistics 
+* Login/Logout - to save the pomos you did 
 * be able to tag what "project" the task is 
 
 ## Technology
