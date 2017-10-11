@@ -9,3 +9,5 @@ componenet's state can be passed down to it's own children as a prop
 https://developmentarc.gitbooks.io/react-indepth/content/life_cycle/birth/premounting_with_componentwillmount.html
 
 https://facebook.github.io/react/docs/thinking-in-react.html
+
+https://www.lauramedalia.com/blog/Resources-I-Recommend-For-Learning-React-Redux-Webpack
